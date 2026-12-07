@@ -2,11 +2,7 @@
 
 This Docker app serves the C# Blazor browser portal and the Java Spring Boot API from one Render web service. The root page (`/`) is the browser sign-in page. The desktop WPF app can continue using the same API URL.
 
-## Demo accounts
 
-- Admin: `admin` / `DemoAdmin2026!`
-- Worker: `demo-worker-one` / `DemoWorker2026!`
-- Worker: `demo-worker-two` / `DemoWorker22026!`
 
 The admin can view the dashboard, employee list, attendance records, and a payroll preview. Admins can start/check fingerprint enrollment for each employee from the Employees page. A worker can view only their own profile and attendance for a selected range of up to five days.
 
