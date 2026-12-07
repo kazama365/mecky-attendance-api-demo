@@ -1,3 +1,8 @@
+Paloma Chee Adriana
+John Wayne C. Tugas
+Jhon Manuel B. Soriano 
+Regine Fe Benito
+
 # Mecky's attendance demo: browser + API
 
 This Docker app serves the C# Blazor browser portal and the Java Spring Boot API from one Render web service. The root page (`/`) is the browser sign-in page. The desktop WPF app can continue using the same API URL.
